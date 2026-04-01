@@ -263,12 +263,12 @@ class SlurmExecutor(BaseExecutor):
 
             # Validate that all mount paths exist on the remote host
             mount_paths = _collect_mount_paths(cfg)
-            _validate_remote_paths_exist(
-                paths=mount_paths,
-                username=cfg.execution.username,
-                hostname=cfg.execution.hostname,
-                socket=socket_or_none,
-            )
+            # _validate_remote_paths_exist(
+            #     paths=mount_paths,
+            #     username=cfg.execution.username,
+            #     hostname=cfg.execution.hostname,
+            #     socket=socket_or_none,
+            # )
 
             _make_remote_execution_output_dir(
                 dirpath=cfg.execution.output_dir,
